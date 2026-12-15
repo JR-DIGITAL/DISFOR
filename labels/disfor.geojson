@@ -27,7 +27,8 @@
             "242": "Wildfire",
             "243": "Wind",
             "244": "Avalanche",
-            "245": "Flood"
+            "245": "Flood",
+            "999": "Land Use without Trees"
         },
         "fields": [
             {
