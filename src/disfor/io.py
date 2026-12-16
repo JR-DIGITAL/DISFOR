@@ -6,12 +6,12 @@ import pooch
 import zstandard as zstd
 
 registry = {
-    "samples.parquet": "fea12863181d6003df2377e39f21ce2b4b94ae8ca509a385460c340610db5a9f",
-    "labels.parquet": "cf742dc08ca91d412a0d5ec7726618042ad43cc87d1d75daa6fb57e972a1130f",
-    "pixel_data.parquet": "0fb66cdba50a8492ab478e7a5e59ed490b84faaaf070c7735f55589bb308b69a",
+    "samples.parquet": "6ef89ad75b8c829c0162f4a8ef134a8116804848c0959ab22e30860acda06cf3",
+    "labels.parquet": "b6218ab2b8292a666044bb42dde97c7b7e3ac02fbb417166b5dc464ca3fd2f15",
+    "pixel_data.parquet": "cac4fb53a9959c3aa7bf00ef6693a385e1aab394df2478bae679244f44cb1224",
     "train_ids.json": "e169fe9f37ebe4f3437bf7ef2f36d86b402f86e9bb6bcc987eba313d40d7b7b1",
     "val_ids.json": "a9f7887e71542560bf9831ce864029ba1e88c4264ef94dcd07949fa734cbb034",
-    "classes.json": "8c0ee798c8e2ba2fc85e98584f35647fd720f7845b2e684ad5ae14d54fc3150e",
+    "classes.json": "bb225d9d747db5742b8489eb4bbd3613a45f4369cbbba3038596dd4d057dad14",
     "disfor-0-499.tar.zst": "ec3e920022cf579461c43902f28cae0a1c2c7bdb62fb67e99991c57ee812bbda",
     "disfor-500-999.tar.zst": "63dc9f18715a6e8da9b49c41f461246485477f41855da2d4090618cb4c9aefea",
     "disfor-1000-1499.tar.zst": "3da9166c1164e91f77591daa43034a3e2831a7472579b5b2d05c7ccdb5b63ec9",
@@ -31,7 +31,7 @@ _DATA_GETTER = pooch.create(
     # to insert the version (see below).
     base_url="https://huggingface.co/datasets/JR-DIGITAL/DISFOR/resolve/{version}/",
     # Change this, whenever the DATA (on huggingface or zenodo) changes
-    version="0.2.1",
+    version="0.2.2",
     # If a version as a "+XX.XXXXX" suffix, we'll assume that this is a dev
     # version and replace the version with this string.
     version_dev="main",
