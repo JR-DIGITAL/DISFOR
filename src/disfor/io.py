@@ -6,9 +6,9 @@ import pooch
 import zstandard as zstd
 
 registry = {
-    "samples.parquet": "6ef89ad75b8c829c0162f4a8ef134a8116804848c0959ab22e30860acda06cf3",
-    "labels.parquet": "b6218ab2b8292a666044bb42dde97c7b7e3ac02fbb417166b5dc464ca3fd2f15",
-    "pixel_data.parquet": "cac4fb53a9959c3aa7bf00ef6693a385e1aab394df2478bae679244f44cb1224",
+    "samples.parquet": "76ff48a686030ef6e3d26f7a45676639c968c18187dfa5777a40ea6df366b4b5",
+    "labels.parquet": "eee5a99a08d1d78af6d5c00641831e712787edbca45f57e06ee13c288664cd5a",
+    "pixel_data.parquet": "57276743c6a93ae934074d8c98a5e6775d43da7b1c30b97a28da9e9b78088b29",
     "train_ids.json": "e169fe9f37ebe4f3437bf7ef2f36d86b402f86e9bb6bcc987eba313d40d7b7b1",
     "val_ids.json": "a9f7887e71542560bf9831ce864029ba1e88c4264ef94dcd07949fa734cbb034",
     "classes.json": "bb225d9d747db5742b8489eb4bbd3613a45f4369cbbba3038596dd4d057dad14",
@@ -31,7 +31,7 @@ _DATA_GETTER = pooch.create(
     # to insert the version (see below).
     base_url="https://huggingface.co/datasets/JR-DIGITAL/DISFOR/resolve/{version}/",
     # Change this, whenever the DATA (on huggingface or zenodo) changes
-    version="0.2.2",
+    version="0.2.3",
     # If a version as a "+XX.XXXXX" suffix, we'll assume that this is a dev
     # version and replace the version with this string.
     version_dev="main",
